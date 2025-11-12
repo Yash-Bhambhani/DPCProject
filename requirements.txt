@@ -1,0 +1,21 @@
+# Multiplayer Tic-Tac-Toe Requirements
+# 
+# This project uses only Python standard library modules.
+# No external packages are required for basic functionality.
+# 
+# Python Version: 3.7+
+# 
+# Standard Library Modules Used:
+# - tkinter (GUI)
+# - socket (Networking)
+# - json (Message serialization)
+# - threading (Concurrent operations)
+# - logging (Diagnostics)
+# - typing (Type hints)
+# - random (Room code generation)
+# - string (Character sets)
+# - time (Timing operations)
+# 
+# Optional (for enhanced testing):
+pytest>=7.0.0  # For running unit tests with pytest
+pytest-cov>=4.0.0  # For test coverage reporting
